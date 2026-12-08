@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" width="240" height="300">
+  <path fill="#edf5ff" d="M0 0h240v300H0z"/>
+  <rect x="24" y="16" width="192" height="268" rx="6" fill="#fff" stroke="#9dbad7" stroke-width="2" stroke-dasharray="6 5"/>
+  <g fill="none" stroke="#4e79a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98 58h27l17 17v42H98zM125 58v17h17M109 87h21m-21 10h21"/>
+    <path d="M66 203h108m-91 15h74m-82 15h90" opacity=".35"/>
+  </g>
+  <text x="120" y="149" fill="#204769" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700">Место для скана</text>
+  <text x="120" y="172" fill="#3e5570" text-anchor="middle" font-family="sans-serif" font-size="12">Не является документом</text>
+</svg>
